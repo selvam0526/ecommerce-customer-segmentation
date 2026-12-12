@@ -1,5 +1,11 @@
 # E-commerce Customer Segmentation & Repeat-Purchase Prediction
 
+**Live app:** [https://ecommerce-customer-segmentation-26.streamlit.app/](https://ecommerce-customer-segmentation-26.streamlit.app/)
+
+![Dashboard](images/Dashboard_1.png)
+![Customer lookup](images/Dashboard_2.png)
+![Upload and score](images/Dashboard_3.png)
+
 An end-to-end data science project on the UCI **Online Retail** data set (541,909 invoice lines, 1 Dec 2010 - 9 Dec 2011):
 
 * **Customer segmentation** with K-Means on log-scaled RFM features (2 segments; the higher-value group is 41% of customers and about 87% of net sales).
