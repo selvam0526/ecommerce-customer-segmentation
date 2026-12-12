@@ -1,0 +1,16 @@
+{
+    "project": "E-commerce Customer Segmentation and Prediction",
+    "repeat_purchase_model": "Gradient boosting",
+    "decision_threshold": 0.493041797517348,
+    "horizon_days": 90,
+    "test_roc_auc": 0.7403158005539012,
+    "test_f1": 0.7251663790978555,
+    "test_average_precision": 0.8075552942848307,
+    "test_brier_score": 0.20912741404236368,
+    "segmentation_clusters": 2,
+    "python_version": "3.12.3",
+    "scikit_learn_version": "1.8.0",
+    "inference_inputs": "Engineered customer-level feature tables; not raw transaction rows",
+    "historical_data_end": "2011-12-09",
+    "production_ready": false
+}

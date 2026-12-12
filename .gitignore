@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/outputs/
+
+# Large raw data (not needed to run the app; keep it local)
+data/data.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+
+# Streamlit secrets (none are used by this project)
+.streamlit/secrets.toml
+
+data.csv
+streamlit_themes/
